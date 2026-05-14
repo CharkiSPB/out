@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[86417,["/fexperience/_next/static/chunks/09uaq3hq3d7h-.js","/fexperience/_next/static/chunks/1191_1eco1k3g.js","/fexperience/_next/static/chunks/15zsd4m3n~.p0.js","/fexperience/_next/static/chunks/0u4-0jodr.jhe.js","/fexperience/_next/static/chunks/13eec-4qn4jh8.js","/fexperience/_next/static/chunks/0cdxj3ypaewvv.js"],"ReviewsList"]
+3:I[23417,["/fexperience/_next/static/chunks/09uaq3hq3d7h-.js","/fexperience/_next/static/chunks/1191_1eco1k3g.js","/fexperience/_next/static/chunks/15zsd4m3n~.p0.js","/fexperience/_next/static/chunks/0u4-0jodr.jhe.js","/fexperience/_next/static/chunks/13eec-4qn4jh8.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","section",null,{"className":"min-h-screen bg-[#0D0805] py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto","children":[["$","h1",null,{"className":"text-3xl md:text-4xl lg:text-5xl font-serif font-bold text-white leading-tight mb-12 text-center","children":"Отзывы участников"}],["$","$L2",null,{}]]}],[["$","script","script-0",{"src":"/fexperience/_next/static/chunks/0cdxj3ypaewvv.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"YrYBlTg1o-7oyjdL54g9a"}
+5:null
